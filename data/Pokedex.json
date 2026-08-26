@@ -1,0 +1,32 @@
+[
+    {
+        "id": "0001",
+        "nombre": "Bulbasaur",
+        "img": "iconos/pokeball.jpg"
+    },
+    {
+        "id": "0002",
+        "nombre": "Ivysaur",
+        "img": "iconos/pokeball.jpg"        
+    },
+    {
+        "id": "0003",
+        "nombre": "Venusaur",
+        "img": "iconos/pokeball.jpg"
+    },
+    {
+        "id": "0004",
+        "nombre": "Charmander",
+        "img": "iconos/pokeball.jpg"
+    },
+    {
+        "id": "0005",
+        "nombre": "Charmileon",
+        "img": "iconos/pokeball.jpg"  
+    },
+    {
+        "id": "0006",
+        "nombre": "Charizard",
+        "img": "iconos/pokeball.jpg" 
+    }
+]
